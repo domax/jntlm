@@ -39,7 +39,8 @@ rules:
   tasks:
     - Break work into small, ordered, verifiable tasks.
     - Each task should be completable in one focused implementation session.
-    - Make tasks concrete enough that an implementation model can execute them without guessing.
+    - Make tasks concrete enough that an implementation model can execute them
+      without guessing.
     - Group related tasks logically (e.g. by phase or component).
 
 # Per-operation guidance (optional)
@@ -49,13 +50,16 @@ operations:
   apply:
     guidance:
       - Follow the approved plan (proposal, specs, design, tasks) strictly.
-      - Work through tasks.md in order and mark each task complete only when fully done.
+      - Work through tasks.md in order and mark each task complete only when
+        fully done.
       - Prefer precise, minimal changes that match existing code style.
       - Read relevant existing code before editing.
-      - If a task is ambiguous or blocked, stop and ask for clarification instead of inventing requirements.
+      - If a task is ambiguous or blocked, stop and ask for clarification
+        instead of inventing requirements.
       - After significant changes, verify against the scenarios in the specs.
 
   archive:
     guidance:
       - Keep the archive summary concise.
       - Confirm that delta specs are ready to be merged into the main specs.
+skillsScope: project
